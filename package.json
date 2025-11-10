@@ -1,0 +1,12 @@
+{
+  "name": "vscode-render",
+  "version": "1.0.0",
+  "description": "VS Code Web (code-server) running on Render with open access",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "code-server": "^4.91.1"
+  }
+}
